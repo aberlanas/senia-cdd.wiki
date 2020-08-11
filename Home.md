@@ -1,4 +1,4 @@
-# Bienvenid@s a la senia-cdd-bionic Wiki!
+# Bienvenid@s a la Wiki del IES La Senia!
 
 En esta Wiki se mostrará infraestructura del centro, así como el Software Instalado y los recursos necesario para su administración.
 
@@ -9,3 +9,6 @@ El propósito es servir como página de referencia para las modificaciones, así
 ### Red
 * [Red Básica](wiki/Conectividad_Basica)
 * [Conectividad Planta 0](wiki/Infraestructura_Planta0)
+
+### Sitios Web
+* [Certificados](wiki/CertBot)
